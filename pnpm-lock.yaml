@@ -84,8 +84,8 @@ importers:
         specifier: ^10.6.10
         version: 10.6.10(eslint@10.16.0(jiti@2.7.0))(typescript@7.0.2)
       fallow:
-        specifier: ^3.33.1
-        version: 3.33.1
+        specifier: ^3.51.0
+        version: 3.51.0
       jiti:
         specifier: ^2.7.0
         version: 2.7.0
@@ -710,43 +710,47 @@ packages:
       '@noble/hashes':
         optional: true
 
-  '@fallow-cli/darwin-arm64@3.33.1':
-    resolution: {integrity: sha512-Bv3l9gDcNttmE7MkRXCWbVNMq4HcQ7Jm7swkAoBR6eoTpImU19R+gyXtmdFLxT7yvJlSxGbg7CTBx+8mkEOXgw==}
+  '@fallow-cli/darwin-arm64@3.51.0':
+    resolution: {integrity: sha512-WNZ1SYPa6dK/Er39HAGuRO3+RJ7qXAdR4glvqkEUu46O6SACQy/Zcuk1Fg9auTdUE0VshS2QIEUdqlvhulzwbA==}
     cpu: [arm64]
     os: [darwin]
 
-  '@fallow-cli/darwin-x64@3.33.1':
-    resolution: {integrity: sha512-dnUlmcJe7Gm1OMFOch0wENCYkNEeI8/xwfnYHljAWuwA01TwOouBQDuhlUH5/PhrDX+aO6i4hXjNVoRaaNt9BQ==}
+  '@fallow-cli/darwin-x64@3.51.0':
+    resolution: {integrity: sha512-HDwD/LvGt4CA97bzpmSBCB7l4QyAszyOtS2EMTDfkd6EMPXn16g7sigARirBiQWxglRr5S5x7XfAmc92iP8gVg==}
     cpu: [x64]
     os: [darwin]
 
-  '@fallow-cli/linux-arm64-gnu@3.33.1':
-    resolution: {integrity: sha512-IbF+myjfVmUqzyazdbsZzf/OdH8syf1DRqi8dBBq2x/ihCo9ZGuX5X5VqOfW2vKsSh5kba0FmmD5YjOo6RmGvQ==}
+  '@fallow-cli/linux-arm64-gnu@3.51.0':
+    resolution: {integrity: sha512-qEAq2ZP5oKfc1mXhsPRdIj++riYsegousTpeQoBv7bbUuplzGaWOh4jpIr27Chatu9q8U5kAkuQqszVayLpjVA==}
     cpu: [arm64]
     os: [linux]
+    libc: [glibc]
 
-  '@fallow-cli/linux-arm64-musl@3.33.1':
-    resolution: {integrity: sha512-p/Y5Y6cl/mEoJROu1aDbzqvCZ99sRH+xwkDn+P7gdYAevzsOZgBVXN/Ijq+HFSLiKpE5M9dJ5dki3XGzR5+6pA==}
+  '@fallow-cli/linux-arm64-musl@3.51.0':
+    resolution: {integrity: sha512-hX0JSaCDW6EV/79xUSbMGyjnowgc59TuxvPHFBTdQrX2Td83ByQ3s7d+cO7UZTyxcC2BpsjW83xErs/SRzhxrQ==}
     cpu: [arm64]
     os: [linux]
+    libc: [musl]
 
-  '@fallow-cli/linux-x64-gnu@3.33.1':
-    resolution: {integrity: sha512-XaJEeutezIeW/IlWRvKtK7IpEjgX9rh/XTAHrzoUqlwkzO8kalD53mFLnuJ42UET9yrw+c49Xh9AO+a9++rwyw==}
+  '@fallow-cli/linux-x64-gnu@3.51.0':
+    resolution: {integrity: sha512-s26w2GIzgMjnTO8DrNXp5QhPgRuN2hLK09PCP7ofungQ5BFytbvbhdmUgYdla14iC+amW0Kw6FKXU6cQWsUYZg==}
     cpu: [x64]
     os: [linux]
+    libc: [glibc]
 
-  '@fallow-cli/linux-x64-musl@3.33.1':
-    resolution: {integrity: sha512-lBRNVdzFIrR5N8FiuhyLOiStAnxM46vbw8N84Ugd5wphEGjz/y1yESmJ4vr4rJ960HiqhphBabtsrGrRBcZwcw==}
+  '@fallow-cli/linux-x64-musl@3.51.0':
+    resolution: {integrity: sha512-G3mvWevLm3UHClu810K6MCrFU93a4PWh/L+drj9LWX39IUCSKRZQXDbThaW2qvcxMRkDUP1kTy4TOWr6FU/Ktg==}
     cpu: [x64]
     os: [linux]
+    libc: [musl]
 
-  '@fallow-cli/win32-arm64-msvc@3.33.1':
-    resolution: {integrity: sha512-MW7HVd1C8mS33nOKup5mzkJFgwdxYXKdAZMf2HPMePkGWb3LrS8wsTcJ5RyHx3FomD81y+2FB/VapWasPK9g6A==}
+  '@fallow-cli/win32-arm64-msvc@3.51.0':
+    resolution: {integrity: sha512-F6w7lVWyspvgriw+428k767aaDOphrC0vDr1c5pfrf9CnnBd2S/OWe1IWYXCdEOlM9CKD8W7zsv9FC7gSRBhtQ==}
     cpu: [arm64]
     os: [win32]
 
-  '@fallow-cli/win32-x64-msvc@3.33.1':
-    resolution: {integrity: sha512-+Km++qhiUZpIxI+JheZns11ETxikQwBR2mMvrp45a/bzxjIN12EHQaJ2mlUbLLWkwR8b7DQVUH7TjwWe35uOyA==}
+  '@fallow-cli/win32-x64-msvc@3.51.0':
+    resolution: {integrity: sha512-yJwwGmpBFFZyESHy/4B6u+dwxyia8fwNSfNfmzFQBq8fnkDR7Ko0njQh5L9aegF3GGOEtFbpRK1V7fNhgDSzvg==}
     cpu: [x64]
     os: [win32]
 
@@ -3486,13 +3490,8 @@ packages:
     resolution: {integrity: sha512-PMARsyh/JtqC20HoGqlFcIlQAyqUtW4PlI1rup1uhYJtKuwAjbvWi3GQMAn+STdHum/dk8xrKfUM1+5SAwpolA==}
     engines: {node: ^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0}
 
-  fallow-type-aware@3.33.1:
-    resolution: {integrity: sha512-YDq+INBmAFk2KpOnX1T97McttUsRwMO0UGpF0gk6CE/R9oVbaYyqUULF7/2XzdGAeOejnhIwCGORCfeCQwfo9Q==}
-    engines: {node: '>=20'}
-    hasBin: true
-
-  fallow@3.33.1:
-    resolution: {integrity: sha512-+fZdeFsb5Fv2/l8WRdjD/eT1D2iRg8q5/0GRyfzV5GRsNCIUnndT7IAdr0q+ZKqH2lVHArkGvDRtVgLwXSMpeA==}
+  fallow@3.51.0:
+    resolution: {integrity: sha512-iCnzzXXnhDNgF1w9wawp2gifmK9KOlHQ+fitB7+kRaHoNIeV7z6PHfFCLq7ItkCwUGBPi1mJ6A608+tgO6eqzQ==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -5962,28 +5961,28 @@ snapshots:
 
   '@exodus/bytes@1.16.0': {}
 
-  '@fallow-cli/darwin-arm64@3.33.1':
+  '@fallow-cli/darwin-arm64@3.51.0':
     optional: true
 
-  '@fallow-cli/darwin-x64@3.33.1':
+  '@fallow-cli/darwin-x64@3.51.0':
     optional: true
 
-  '@fallow-cli/linux-arm64-gnu@3.33.1':
+  '@fallow-cli/linux-arm64-gnu@3.51.0':
     optional: true
 
-  '@fallow-cli/linux-arm64-musl@3.33.1':
+  '@fallow-cli/linux-arm64-musl@3.51.0':
     optional: true
 
-  '@fallow-cli/linux-x64-gnu@3.33.1':
+  '@fallow-cli/linux-x64-gnu@3.51.0':
     optional: true
 
-  '@fallow-cli/linux-x64-musl@3.33.1':
+  '@fallow-cli/linux-x64-musl@3.51.0':
     optional: true
 
-  '@fallow-cli/win32-arm64-msvc@3.33.1':
+  '@fallow-cli/win32-arm64-msvc@3.51.0':
     optional: true
 
-  '@fallow-cli/win32-x64-msvc@3.33.1':
+  '@fallow-cli/win32-x64-msvc@3.51.0':
     optional: true
 
   '@floating-ui/core@1.8.0':
@@ -8324,24 +8323,18 @@ snapshots:
       jest-mock: 30.4.1
       jest-util: 30.4.1
 
-  fallow-type-aware@3.33.1:
-    dependencies:
-      typescript: 7.0.2
-    optional: true
-
-  fallow@3.33.1:
+  fallow@3.51.0:
     dependencies:
       detect-libc: 2.1.2
     optionalDependencies:
-      '@fallow-cli/darwin-arm64': 3.33.1
-      '@fallow-cli/darwin-x64': 3.33.1
-      '@fallow-cli/linux-arm64-gnu': 3.33.1
-      '@fallow-cli/linux-arm64-musl': 3.33.1
-      '@fallow-cli/linux-x64-gnu': 3.33.1
-      '@fallow-cli/linux-x64-musl': 3.33.1
-      '@fallow-cli/win32-arm64-msvc': 3.33.1
-      '@fallow-cli/win32-x64-msvc': 3.33.1
-      fallow-type-aware: 3.33.1
+      '@fallow-cli/darwin-arm64': 3.51.0
+      '@fallow-cli/darwin-x64': 3.51.0
+      '@fallow-cli/linux-arm64-gnu': 3.51.0
+      '@fallow-cli/linux-arm64-musl': 3.51.0
+      '@fallow-cli/linux-x64-gnu': 3.51.0
+      '@fallow-cli/linux-x64-musl': 3.51.0
+      '@fallow-cli/win32-arm64-msvc': 3.51.0
+      '@fallow-cli/win32-x64-msvc': 3.51.0
 
   fast-deep-equal@3.1.3: {}
 
