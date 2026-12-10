@@ -37,7 +37,7 @@
 	"devDependencies":
 	{
 		"@chromatic-com/storybook": "^5.6.1",
-		"@cloudflare/workers-types": "^5.20261129.1",
+		"@cloudflare/workers-types": "^5.20261201.1",
 		"@storybook/addon-a11y": "^10.6.9",
 		"@storybook/addon-docs": "^10.6.10",
 		"@storybook/addon-onboarding": "^10.6.9",
