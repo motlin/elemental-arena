@@ -35,7 +35,7 @@ jobs:
       # `npm i wrangler@4` ends in EUNSUPPORTEDPROTOCOL.
       # Nothing is cached in a job that holds the Cloudflare credentials: a poisoned cache would be
       # a poisoned deploy.
-      - uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
+      - uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
         with:
           cache: false
         env:
